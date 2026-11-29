@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "explanation": "Beaker: Cốc thủy tinh mỏ rót (dùng để chứa, pha chế dung dịch dung lượng lớn)."
+  },
+  {
+    "id": 2,
+    "explanation": "Erlenmeyer flask: Bình nón (dùng cho chuẩn độ, đun nóng chất lỏng tránh bắn tóe)."
+  },
+  {
+    "id": 3,
+    "explanation": "Volumetric flask: Bình định mức (dùng để pha dung dịch có nồng độ mol chính xác)."
+  },
+  {
+    "id": 4,
+    "explanation": "Burette: Buret (ống thủy tinh có khóa dùng trong phép chuẩn độ thể tích chính xác cao)."
+  },
+  {
+    "id": 5,
+    "explanation": "Pipette: Pipet (ống hút định lượng dung dịch)."
+  },
+  {
+    "id": 6,
+    "explanation": "Graduated cylinder: Ống đong có vạch chia độ."
+  },
+  {
+    "id": 7,
+    "explanation": "Test tube: Ống nghiệm."
+  },
+  {
+    "id": 8,
+    "explanation": "Petri dish: Đĩa Petri (dùng nuôi cấy vi sinh hoặc chứa mẫu)."
+  },
+  {
+    "id": 9,
+    "explanation": "Condenser: Ống sinh hàn (dùng trong hệ thống chưng cất, hoàn lưu)."
+  },
+  {
+    "id": 10,
+    "explanation": "Funnel: Phễu lọc / Phễu chiết."
+  },
+  {
+    "id": 11,
+    "explanation": "Dropper: Ống nhỏ giọt."
+  },
+  {
+    "id": 12,
+    "explanation": "Rack: Giá để ống nghiệm."
+  }
+]
