@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "question": "Bạn cần một dụng cụ để chứa và pha chế dung dịch dung lượng lớn, có mỏ rót thuận tiện khi đổ chất lỏng. Dụng cụ nào phù hợp?",
+    "options": [
+      { "key": "A", "text": "Beaker (/ˈbiː.kər/)" },
+      { "key": "B", "text": "Burette (/bjʊəˈret/)" },
+      { "key": "C", "text": "Condenser (/kənˈden.sər/)" },
+      { "key": "D", "text": "Rack (/ræk/)" }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": 2,
+    "question": "Trong phép chuẩn độ hoặc khi cần đun nóng, lắc dung dịch mà hạn chế bắn tóe ra ngoài, bạn sẽ chọn dụng cụ nào?",
+    "options": [
+      { "key": "A", "text": "Petri dish (/ˈpet.ri ˌdɪʃ/ / /ˈpiː.tri ˌdɪʃ/)" },
+      { "key": "B", "text": "Erlenmeyer flask (/ˈɜː.lən.maɪ.ə ˌflɑːsk/)" },
+      { "key": "C", "text": "Dropper (/ˈdrɒp.ər/)" },
+      { "key": "D", "text": "Funnel (/ˈfʌn.əl/)" }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": 3,
+    "question": "Để pha chế một dung dịch có nồng độ mol chính xác cao, bạn cần sử dụng loại bình thủy tinh nào?",
+    "options": [
+      { "key": "A", "text": "Volumetric flask (/ˌvɒl.jəˌmet.rɪk ˈflɑːsk/)" },
+      { "key": "B", "text": "Test tube (/ˈtest ˌtjuːb/)" },
+      { "key": "C", "text": "Beaker (/ˈbiː.kər/)" },
+      { "key": "D", "text": "Rack (/ræk/)" }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": 4,
+    "question": "Khi thực hiện phép chuẩn độ thể tích chính xác cao và cần ống thủy tinh có khóa điều chỉnh lượng dung dịch nhỏ xuống, bạn chọn dụng cụ nào?",
+    "options": [
+      { "key": "A", "text": "Graduated cylinder (/ˌɡræd.ju.eɪ.tɪd ˈsɪl.ɪn.dər/)" },
+      { "key": "B", "text": "Burette (/bjʊəˈret/)" },
+      { "key": "C", "text": "Petri dish (/ˈpet.ri ˌdɪʃ/ / /ˈpiː.tri ˌdɪʃ/)" },
+      { "key": "D", "text": "Dropper (/ˈdrɒp.ər/)" }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": 5,
+    "question": "Bạn cần hút và định lượng chính xác thể tích dung dịch để chuyển sang bình khác. Dụng cụ nào đáp ứng mục đích này?",
+    "options": [
+      { "key": "A", "text": "Pipette (/pɪˈpet/ / /paɪˈpet/)" },
+      { "key": "B", "text": "Condenser (/kənˈden.sər/)" },
+      { "key": "C", "text": "Erlenmeyer flask (/ˈɜː.lən.maɪ.ə ˌflɑːsk/)" },
+      { "key": "D", "text": "Rack (/ræk/)" }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": 6,
+    "question": "Để đong nhanh thể tích chất lỏng theo vạch chia độ trên thân ống trong thao tác thực hành thông thường, bạn chọn dụng cụ nào?",
+    "options": [
+      { "key": "A", "text": "Volumetric flask (/ˌvɒl.jəˌmet.rɪk ˈflɑːsk/)" },
+      { "key": "B", "text": "Graduated cylinder (/ˌɡræd.ju.eɪ.tɪd ˈsɪl.ɪn.dər/)" },
+      { "key": "C", "text": "Burette (/bjʊəˈret/)" },
+      { "key": "D", "text": "Funnel (/ˈfʌn.əl/)" }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": 7,
+    "question": "Khi cần làm phản ứng lượng nhỏ hoặc quan sát nhanh dấu hiệu hóa học của mẫu chất lỏng, bạn dùng dụng cụ nào?",
+    "options": [
+      { "key": "A", "text": "Test tube (/ˈtest ˌtjuːb/)" },
+      { "key": "B", "text": "Condenser (/kənˈden.sər/)" },
+      { "key": "C", "text": "Graduated cylinder (/ˌɡræd.ju.eɪ.tɪd ˈsɪl.ɪn.dər/)" },
+      { "key": "D", "text": "Volumetric flask (/ˌvɒl.jəˌmet.rɪk ˈflɑːsk/)" }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": 8,
+    "question": "Bạn cần nuôi cấy vi sinh hoặc chứa mẫu thí nghiệm dạng đĩa nông, miệng rộng. Dụng cụ nào đúng nhất?",
+    "options": [
+      { "key": "A", "text": "Pipette (/pɪˈpet/ / /paɪˈpet/)" },
+      { "key": "B", "text": "Petri dish (/ˈpet.ri ˌdɪʃ/ / /ˈpiː.tri ˌdɪʃ/)" },
+      { "key": "C", "text": "Burette (/bjʊəˈret/)" },
+      { "key": "D", "text": "Beaker (/ˈbiː.kər/)" }
+    ],
+    "correctKey": "B"
+  },
+  {
+    "id": 9,
+    "question": "Trong hệ thống chưng cất hoặc hoàn lưu, bộ phận nào làm nhiệm vụ làm lạnh và ngưng tụ hơi thành chất lỏng?",
+    "options": [
+      { "key": "A", "text": "Condenser (/kənˈden.sər/)" },
+      { "key": "B", "text": "Dropper (/ˈdrɒp.ər/)" },
+      { "key": "C", "text": "Rack (/ræk/)" },
+      { "key": "D", "text": "Erlenmeyer flask (/ˈɜː.lən.maɪ.ə ˌflɑːsk/)" }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": 10,
+    "question": "Khi cần rót chất lỏng vào bình cổ hẹp, lọc tách chất rắn/dịch lỏng hoặc chiết chất lỏng, bạn chọn dụng cụ nào?",
+    "options": [
+      { "key": "A", "text": "Funnel (/ˈfʌn.əl/)" },
+      { "key": "B", "text": "Test tube (/ˈtest ˌtjuːb/)" },
+      { "key": "C", "text": "Petri dish (/ˈpet.ri ˌdɪʃ/ / /ˈpiː.tri ˌdɪʃ/)" },
+      { "key": "D", "text": "Pipette (/pɪˈpet/ / /paɪˈpet/)" }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": 11,
+    "question": "Bạn muốn lấy và nhỏ từng giọt nhỏ dung dịch để kiểm soát lượng chất lỏng thêm vào phản ứng. Dụng cụ nào phù hợp?",
+    "options": [
+      { "key": "A", "text": "Dropper (/ˈdrɒp.ər/)" },
+      { "key": "B", "text": "Volumetric flask (/ˌvɒl.jəˌmet.rɪk ˈflɑːsk/)" },
+      { "key": "C", "text": "Condenser (/kənˈden.sər/)" },
+      { "key": "D", "text": "Graduated cylinder (/ˌɡræd.ju.eɪ.tɪd ˈsɪl.ɪn.dər/)" }
+    ],
+    "correctKey": "A"
+  },
+  {
+    "id": 12,
+    "question": "Sau khi chuẩn bị nhiều ống nghiệm, bạn cần đặt chúng thẳng đứng, gọn gàng và an toàn trên bàn thí nghiệm. Bạn chọn dụng cụ nào?",
+    "options": [
+      { "key": "A", "text": "Burette (/bjʊəˈret/)" },
+      { "key": "B", "text": "Rack (/ræk/)" },
+      { "key": "C", "text": "Funnel (/ˈfʌn.əl/)" },
+      { "key": "D", "text": "Beaker (/ˈbiː.kər/)" }
+    ],
+    "correctKey": "B"
+  }
+]
