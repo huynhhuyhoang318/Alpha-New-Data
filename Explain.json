@@ -1,0 +1,152 @@
+{
+  "1": {
+    "type": "Dụng cụ thí nghiệm",
+    "title": "Beaker (/ˈbiː.kər/)",
+    "description": "Cốc thủy tinh mỏ rót (dùng để chứa, pha chế dung dịch dung lượng lớn)."
+  },
+  "2": {
+    "type": "Dụng cụ thí nghiệm",
+    "title": "Erlenmeyer flask (/ˈɜː.lən.maɪ.ə ˌflɑːsk/)",
+    "description": "Bình nón (dùng cho chuẩn độ, đun nóng chất lỏng tránh bắn tóe)."
+  },
+  "3": {
+    "type": "Dụng cụ thí nghiệm",
+    "title": "Volumetric flask (/ˌvɒl.jəˌmet.rɪk ˈflɑːsk/)",
+    "description": "Bình định mức (dùng để pha dung dịch có nồng độ mol chính xác)."
+  },
+  "4": {
+    "type": "Dụng cụ thí nghiệm",
+    "title": "Burette (/bjʊəˈret/)",
+    "description": "Buret (ống thủy tinh có khóa dùng trong phép chuẩn độ thể tích chính xác cao)."
+  },
+  "5": {
+    "type": "Dụng cụ thí nghiệm",
+    "title": "Pipette (/pɪˈpet/ - /paɪˈpet/)",
+    "description": "Pipet (ống hút định lượng dung dịch)."
+  },
+  "6": {
+    "type": "Dụng cụ thí nghiệm",
+    "title": "Graduated cylinder (/ˌɡræd.ju.eɪ.tɪd ˈsɪl.ɪn.dər/)",
+    "description": "Ống đong có vạch chia độ."
+  },
+  "7": {
+    "type": "Dụng cụ thí nghiệm",
+    "title": "Test tube (/ˈtest ˌtjuːb/)",
+    "description": "Ống nghiệm."
+  },
+  "8": {
+    "type": "Dụng cụ thí nghiệm",
+    "title": "Petri dish (/ˈpet.ri ˌdɪʃ/ - /ˈpiː.tri ˌdɪʃ/)",
+    "description": "Đĩa Petri (dùng nuôi cấy vi sinh hoặc chứa mẫu)."
+  },
+  "9": {
+    "type": "Dụng cụ thí nghiệm",
+    "title": "Condenser (/kənˈden.sər/)",
+    "description": "Ống sinh hàn (dùng trong hệ thống chưng cất, hoàn lưu)."
+  },
+  "10": {
+    "type": "Dụng cụ thí nghiệm",
+    "title": "Funnel (/ˈfʌn.əl/)",
+    "description": "Phễu lọc / Phễu chiết."
+  },
+  "11": {
+    "type": "Dụng cụ thí nghiệm",
+    "title": "Dropper (/ˈdrɒp.ər/)",
+    "description": "Ống nhỏ giọt."
+  },
+  "12": {
+    "type": "Dụng cụ thí nghiệm",
+    "title": "Rack (/ræk/)",
+    "description": "Giá để ống nghiệm."
+  },
+  "13": {
+    "type": "Thiết bị",
+    "title": "Clamp (/klæmp/)",
+    "description": "Kẹp thí nghiệm (giữ dụng cụ trên giá đỡ)."
+  },
+  "14": {
+    "type": "Thiết bị",
+    "title": "Fume hood (/ˈfjuːm ˌhʊd/)",
+    "description": "Tủ hút khí độc (thiết bị an toàn quan trọng khi thao tác với chất dễ bay hơi, độc hại)."
+  },
+  "15": {
+    "type": "Thiết bị",
+    "title": "Scale (/skeɪl/)",
+    "description": "Cân phân tích / Cân điện tử phòng thí nghiệm."
+  },
+  "16": {
+    "type": "Thiết bị",
+    "title": "Thermometer (/θəˈmɒm.ɪ.tər/)",
+    "description": "Nhiệt kế."
+  },
+  "17": {
+    "type": "Hóa chất - Thao tác thực hành",
+    "title": "Reagent (/ˌriːˈeɪ.dʒənt/)",
+    "description": "Thuốc thử, chất phản ứng chuẩn hóa."
+  },
+  "18": {
+    "type": "Hóa chất - Thao tác thực hành",
+    "title": "Catalyst (/ˈkæt.əl.ɪst/)",
+    "description": "Chất xúc tác (làm thay đổi tốc độ phản ứng mà không bị tiêu hao)."
+  },
+  "19": {
+    "type": "Hóa chất - Thao tác thực hành",
+    "title": "Litmus paper (/ˈlɪt.məs ˌpeɪ.pər/)",
+    "description": "Giấy quỳ (chất chỉ thị màu pH truyền thống)."
+  },
+  "20": {
+    "type": "Hóa chất - Thao tác thực hành",
+    "title": "Filtrate (/ˈfɪl.treɪt/)",
+    "description": "Dịch lọc (phần chất lỏng đi qua phễu lọc sau quá trình lọc)."
+  },
+  "21": {
+    "type": "Hóa chất - Thao tác thực hành",
+    "title": "Precipitate (V) (/prɪˈsɪp.ɪ.teɪt/)",
+    "description": "Kết tủa (chất rắn tách ra từ dung dịch trong phản ứng trao đổi hoặc oxy hóa - khử)."
+  },
+  "22": {
+    "type": "Hóa chất - Thao tác thực hành",
+    "title": "Titration (/taɪˈtreɪ.ʃən/)",
+    "description": "Phép chuẩn độ (kỹ thuật định lượng xác định nồng độ dung dịch)."
+  },
+  "23": {
+    "type": "Hóa chất - Thao tác thực hành",
+    "title": "Titrate (V) (/taɪˈtreɪt/)",
+    "description": "Thực hiện phép chuẩn độ."
+  },
+  "24": {
+    "type": "Hóa chất - Thao tác thực hành",
+    "title": "Calibrate (V) (/ˈkæl.ɪ.breɪt/)",
+    "description": "Hiệu chuẩn (hiệu chỉnh thiết bị đo lường để đảm bảo độ chính xác)."
+  },
+  "25": {
+    "type": "Hóa chất - Thao tác thực hành",
+    "title": "Vaporization (/ˌveɪ.pər.aɪˈzeɪ.ʃən/)",
+    "description": "Sự bay hơi / Hóa hơi."
+  },
+  "26": {
+    "type": "Hóa chất - Thao tác thực hành",
+    "title": "Precipitation (/prɪˌsɪp.ɪˈteɪ.ʃən/)",
+    "description": "Sự kết tủa (quá trình hình thành kết tủa)."
+  },
+  "27": {
+    "type": "Hóa chất - Thao tác thực hành",
+    "title": "Experiment (/ɪkˈsper.ɪ.mənt/)",
+    "description": "Thí nghiệm khoa học."
+  },
+  "28": {
+    "type": "An toàn phòng thí nghiệm",
+    "title": "Safety glasses (/ˈseɪf.ti ˌɡlɑː.sɪz/)",
+    "description": "Kính bảo hộ an toàn (bảo vệ mắt khỏi hóa chất bắn tóe)."
+  },
+  "29": {
+    "type": "An toàn phòng thí nghiệm",
+    "title": "Lab coat (/ˈlæb ˌkəʊt/)",
+    "description": "Áo blouse phòng thí nghiệm."
+  },
+  "30": {
+    "type": "An toàn phòng thí nghiệm",
+    "title": "Laboratory (/ləˈbɒr.ə.tər.i/)",
+    "description": "Phòng thí nghiệm."
+  }
+}
