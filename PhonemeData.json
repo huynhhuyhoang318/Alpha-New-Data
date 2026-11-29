@@ -117,60 +117,60 @@
   },
   "3": {
     "Hydrochloric acid": {
-      "letters": "h|y|dr|o|ch|lor|i|c| |a|c|i|d",
-      "phonemes": "h|aɪ|dr|ə|kl|ɔː|r|ɪk| |æ|s|ɪ|d"
+      "letters": "h|y|dr|o|chl|o|r|i|c| |a|c|i|d",
+      "phonemes": "h|aɪ|dr|ə|kl|ɔː|r|ɪ|k| |æ|s|ɪ|d"
     },
     "Sulfuric acid": {
-      "letters": "s|u|l|f|ur|i|c| |a|c|i|d",
-      "phonemes": "s|ʌ|l|f|jʊə|r|ɪk| |æ|s|ɪ|d"
+      "letters": "s|u|l|f|u|r|i|c| |a|c|i|d",
+      "phonemes": "s|ʌ|l|f|jʊə|r|ɪ|k| |æ|s|ɪ|d"
     },
     "Nitric acid": {
       "letters": "n|i|tr|i|c| |a|c|i|d",
       "phonemes": "n|aɪ|tr|ɪk| |æ|s|ɪ|d"
     },
     "Carbonic acid": {
-      "letters": "c|a|r|bon|i|c| |a|c|i|d",
-      "phonemes": "k|ɑː|b|ɒn|ɪk| |æ|s|ɪ|d"
+      "letters": "c|ar|b|on|i|c| |a|c|i|d",
+      "phonemes": "k|ɑː|b|ɒn|ɪ|k| |æ|s|ɪ|d"
     },
     "Phosphoric acid": {
-      "letters": "ph|o|sph|or|i|c| |a|c|i|d",
-      "phonemes": "f|ɒs|f|ɒr|ɪk| |æ|s|ɪ|d"
+      "letters": "ph|o|s|ph|o|r|i|c| |a|c|i|d",
+      "phonemes": "f|ɒ|s|f|ɒ|r|ɪ|k| |æ|s|ɪ|d"
     }
   },
   "4": {
     "Sodium hydroxide": {
-      "letters": "s|o|d|i|um| |h|y|dr|ox|i|d|e",
-      "phonemes": "səʊ|d|i|ə|m| |h|aɪ|dr|ɒk|s|ai|d|e"
+      "letters": "s|o|d|i|um| |h|y|dr|o|x|i|de",
+      "phonemes": "s|əʊ|d|i|ə|m| |h|aɪ|dr|ɒ|ks|ai|d"
     },
     "Calcium hydroxide": {
-      "letters": "c|al|c|i|um| |h|y|dr|ox|i|d|e",
-      "phonemes": "k|æl|s|i|ə|m| |h|aɪ|dr|ɒk|s|ai|d|e"
+      "letters": "c|al|c|i|um| |h|y|dr|o|x|i|de",
+      "phonemes": "k|æl|s|i|əm| |h|aɪ|dr|ɒ|ks|ai|d"
     }
   },
   "5": {
     "Carbon dioxide": {
-      "letters": "c|a|r|b|o|n| |d|i|ox|i|d|e",
-      "phonemes": "k|ɑː|b|ə|n| |d|aɪ|ɒk|s|ai|d|e"
+      "letters": "c|ar|b|o|n| |d|i|o|x|i|de",
+      "phonemes": "k|ɑː|b|ə|n| |d|aɪ|ɒ|ks|ai|d"
     },
     "Carbon monoxide": {
-      "letters": "c|a|r|b|o|n| |m|o|n|ox|i|d|e",
-      "phonemes": "k|ɑː|b|ə|n| |m|ə|n|ɒk|s|ai|d|e"
+      "letters": "c|ar|b|o|n| |m|o|n|o|x|i|de",
+      "phonemes": "k|ɑː|b|ə|n| |m|ə|n|ɒ|ks|ai|d"
     },
     "Sulfur dioxide": {
-      "letters": "s|u|l|f|ur| |d|i|ox|i|d|e",
-      "phonemes": "s|ʌ|l|f|ə| |d|aɪ|ɒk|s|ai|d|e"
+      "letters": "s|u|l|f|ur| |d|i|o|x|i|de",
+      "phonemes": "s|ʌ|l|f|ə| |d|aɪ|ɒ|ks|ai|d"
     },
     "Nitrogen dioxide": {
-      "letters": "n|i|tr|o|g|e|n| |d|i|ox|i|d|e",
-      "phonemes": "n|aɪ|tr|ə|dʒ|ə|n| |d|aɪ|ɒk|s|ai|d|e"
+      "letters": "n|i|tr|o|g|e|n| |d|i|o|x|i|de",
+      "phonemes": "n|aɪ|tr|ə|dʒ|ə|n| |d|aɪ|ɒ|ks|ai|d"
     },
     "Nitrous oxide": {
-      "letters": "n|i|tr|ou|s| |ox|i|d|e",
-      "phonemes": "n|aɪ|tr|əʊ|s| |ɒk|s|ai|d|e"
+      "letters": "n|i|tr|ou|s| |o|x|i|de",
+      "phonemes": "n|aɪ|tr|əʊ|s| |ɒ|ks|ai|d"
     },
     "Magnesium oxide": {
-      "letters": "m|ag|n|e|s|i|um| |ox|i|d|e",
-      "phonemes": "m|æɡ|n|iː|z|i|əm| |ɒk|s|ai|d|e"
+      "letters": "m|ag|n|e|s|i|um| |o|x|i|de",
+      "phonemes": "m|æɡ|n|iː|z|i|əm| |ɒ|ks|ai|d"
     }
   },
   "6": {
