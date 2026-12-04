@@ -1,0 +1,47 @@
+{
+  "True": {
+    "audioUrl": "https://raw.githubusercontent.com/huynhhuyhoang318/Alpha-New-Data/main/Question%20Audio/True.mp3",
+    "cues": [
+      {
+        "start": 0.0,
+        "end": 1.8,
+        "text": "Correct! That's the right tool."
+      },
+      {
+        "start": 1.8,
+        "end": 4.2,
+        "text": "A careful student makes a safe scientist."
+      },
+      {
+        "start": 4.2,
+        "end": 6.8,
+        "text": "Stay sharp and continue to the next question!"
+      }
+    ]
+  },
+  "False": {
+    "audioUrl": "https://raw.githubusercontent.com/huynhhuyhoang318/Alpha-New-Data/main/Question%20Audio/False.mp3",
+    "cues": [
+      {
+        "start": 0.0,
+        "end": 2.0,
+        "text": "Warning! Stop right there!"
+      },
+      {
+        "start": 2.0,
+        "end": 5.5,
+        "text": "Never guess in the lab—using the wrong equipment can cause dangerous accidents."
+      },
+      {
+        "start": 5.5,
+        "end": 7.2,
+        "text": "Safety comes first!"
+      },
+      {
+        "start": 7.2,
+        "end": 10.5,
+        "text": "Read the key clues again and pick the right tool."
+      }
+    ]
+  }
+}
