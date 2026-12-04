@@ -28,15 +28,13 @@
     "Sulfur",
     "Hydrogen",
     "Phosphorus",
-    "Helium",
-    "Neon"
+    "Helium"
   ],
   "3": [
     "Hydrochloric acid",
     "Sulfuric acid",
     "Nitric acid",
-    "Carbonic acid",
-    "Phosphoric acid"
+    "Carbonic acid"
   ],
   "4": [
     "Sodium hydroxide",
@@ -47,12 +45,10 @@
     "Carbon monoxide",
     "Sulfur dioxide",
     "Nitrogen dioxide",
-    "Nitrous oxide",
-    "Magnesium oxide"
+    "Nitrous oxide"
   ],
   "6": [
     "Sodium chloride",
-    "Calcium chloride",
     "Sodium bicarbonate",
     "Sodium carbonate",
     "Calcium carbonate",
@@ -92,7 +88,6 @@
   ],
   "8": [
     "Beaker",
-    "Erlenmeyer flask",
     "Volumetric flask",
     "Burette",
     "Pipette",
@@ -112,7 +107,6 @@
     "Litmus paper",
     "Filtrate",
     "Precipitate",
-    "Titration",
     "Titrate",
     "Calibrate",
     "Vaporization",
